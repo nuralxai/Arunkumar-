@@ -1,0 +1,7 @@
+{
+  "name": "arunkumar-nataraj-site",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  }
+}
