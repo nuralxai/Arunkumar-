@@ -2,6 +2,7 @@
 (() => {
   const now = new Date();
   if (!(now.getMonth() === 11 && now.getDate() <= 27)) return;
+  if (new URLSearchParams(location.search).has('glitch')) return; // glitch preview: no snow
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const c = document.createElement('canvas');
   c.id = 'snow'; c.setAttribute('aria-hidden', 'true');
