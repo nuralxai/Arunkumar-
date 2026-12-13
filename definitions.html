@@ -135,7 +135,107 @@ canvas[data-model]{display:block;width:100%;max-width:240px;aspect-ratio:1;margi
 .cube+h1{margin-top:28px}
 @keyframes spin{from{transform:rotateX(-25deg) rotateY(0)}to{transform:rotateX(-25deg) rotateY(360deg)}}
 @media (prefers-reduced-motion:reduce){.cube{animation:none;transform:rotateX(-25deg) rotateY(35deg)}}
+
+/* Bright theme */
+:root{--charcoal:#fffaf0;--charcoal-2:#ffffff;--line:#ecdfc6;--sand:#1a1b35;--sand-2:#ffffff;--muted:#54587a;--blue:#1f5bff;--blue-light:#e8185a}
+.announce{background:linear-gradient(90deg,#1f5bff,#8b3dff,#e8185a)}
+.brand span,em{color:#e8185a}
+.label{color:#6d35d9}
+.hero{background:radial-gradient(circle at 85% 20%,#ffe27a88,transparent 45%),radial-gradient(circle at 10% 90%,#7fe3ff66,transparent 40%),radial-gradient(circle at 60% 100%,#ff9ec266,transparent 40%)}
+.stage::before{background:radial-gradient(circle,rgba(139,61,255,.3),transparent 68%)}
+.chip{background:rgba(255,255,255,.9);box-shadow:0 10px 24px rgba(60,40,120,.14)}
+.facts .fact strong{color:#1f5bff}.facts .fact:nth-child(2) strong{color:#e8185a}.facts .fact:nth-child(3) strong{color:#8b3dff}
+.venture{box-shadow:0 14px 34px rgba(60,40,120,.1);border-top:6px solid #e8185a;background:linear-gradient(170deg,#ffe9f1,#fff 55%)}
+.venture+.venture{border-top-color:#f2a900;background:linear-gradient(170deg,#fff3c4,#fff 55%)}
+.sand{background:#e4f0ff;color:var(--sand)}
+.sand .label{color:#6d35d9}.sand em{color:var(--blue)}
+.services{gap:14px;background:none;border:0}
+.service{border-radius:14px;border-top:6px solid #1f5bff;box-shadow:0 12px 28px rgba(31,91,255,.12)}
+.service:nth-child(2){border-top-color:#e8185a}.service:nth-child(3){border-top-color:#8b3dff}.service:nth-child(4){border-top-color:#f2a900}
+.service p{color:var(--muted)}
+.tilt:hover{box-shadow:0 24px 50px rgba(60,40,120,.2)}
+.contact{background:linear-gradient(120deg,#1f5bff,#8b3dff 55%,#e8185a)}
+.contact .btn{background:#fff;border-color:#fff;color:#1a1b35}
+.btn:not(.btn-blue):hover{border-color:#8b3dff}
+.path{list-style:none;position:relative;max-width:720px;padding-left:34px}
+.path::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:3px;background:linear-gradient(#1f5bff,#8b3dff,#e8185a)}
+.path li{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:16px;box-shadow:0 10px 24px rgba(60,40,120,.08)}
+.path li::before{content:"";position:absolute;left:-34px;top:28px;width:19px;height:19px;border-radius:50%;background:#1f5bff;border:4px solid #fff;box-shadow:0 0 0 2px #1f5bff}
+.path li+li::before{background:#e8185a;box-shadow:0 0 0 2px #e8185a}
+.path h3{font-size:24px;margin:4px 0 6px}.path p{color:var(--muted)}
+.term{box-shadow:0 12px 28px rgba(60,40,120,.1)}
+.term:target{background:#fff1b8;color:#1a1b35}
+.cube i{background:rgba(139,61,255,.3);border-color:#8b3dff}
+
+/* Sky blue and electric cyan */
+:root{--sky:#87ceeb;--cyan:#00e5ff;--charcoal:#f2fbff;--line:#c4e8f7}
+body{background:linear-gradient(180deg,#e3f6ff,#f7fdff 30%,#e3f6ff 70%,#f7fdff)}
+.announce{background:linear-gradient(90deg,#00e5ff,#87ceeb,#00e5ff);color:#08243a;font-weight:600}
+.hero{background:radial-gradient(circle at 85% 15%,#00e5ff66,transparent 45%),radial-gradient(circle at 10% 85%,#87ceebaa,transparent 45%),linear-gradient(180deg,#d9f3ff,#f2fbff)}
+.stage::before{background:radial-gradient(circle,rgba(0,229,255,.45),transparent 68%)}
+.chip{border:2px solid var(--cyan)}
+.sand{background:linear-gradient(160deg,#87ceeb,#bfeeff 50%,#9ff3ff)}
+.sand .label{color:#1b3f8f}
+.service:nth-child(1),.service:nth-child(3){border-top-color:#00e5ff}
+.path::before{background:linear-gradient(#00e5ff,#87ceeb,#1f5bff)}
+.path li{border-left:6px solid var(--cyan)}
+.path li::before,.path li+li::before{background:#00e5ff;box-shadow:0 0 0 2px #1f5bff,0 0 14px #00e5ff}
+.contact{background:linear-gradient(120deg,#00e5ff,#87ceeb 55%,#00e5ff);color:#08243a}
+.contact .btn{background:#08243a;border-color:#08243a;color:#fff}
+.terms a,.tags a{background:#e6fbff;border-color:#00b8d4}
+.terms a:hover,.tags a:hover{background:var(--cyan);color:#08243a}
+.term{border-left-color:var(--cyan)}
+
+/* Jet black */
+:root{--jet:#0a0a0a}
+header{background:var(--jet);border-color:var(--jet)}
+header .brand{color:#fff}header .brand span{color:#00e5ff}
+header .links{color:#c9d3da}header .links a:hover{color:#00e5ff}
+header .btn:not(.btn-blue){color:#fff;border-color:#00e5ff}
+#ventures{background:var(--jet)}
+#ventures h2{color:#fff}#ventures h2 em{color:#00e5ff}
+#ventures .label{color:#87ceeb}
+#ventures .venture,#ventures .venture+.venture{background:#141416;border-color:#26262a;border-top:6px solid #00e5ff;box-shadow:none}
+#ventures .venture+.venture{border-top-color:#87ceeb}
+#ventures h3{color:#fff}#ventures p:not(.label){color:#b9c2c9}
+#ventures .terms a{background:transparent;color:#fff;border-color:#00e5ff}
+#ventures .terms a:hover{background:#00e5ff;color:var(--jet)}
+.contact{background:var(--jet);color:#fff}
+.contact h2{color:#fff}
+.contact .btn{background:#00e5ff;border-color:#00e5ff;color:var(--jet)}
+footer{background:var(--jet);color:#c9d3da;border-top:1px solid #26262a}
+
+/* Futuristic portfolio: neon on jet black, glass panels, grid */
+:root{--serif:"Space Grotesk",Bahnschrift,"Segoe UI",sans-serif;--sans:"Space Grotesk","Segoe UI",system-ui,sans-serif;
+  --charcoal:#0a0a0a;--charcoal-2:#121218;--line:#2a2440;--sand:#f1efff;--muted:#b3aecb;--neon:#00e5ff;--violet:#a56cff}
+body{background:#0a0a0a;color:var(--sand)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(165,108,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(165,108,255,.13) 1px,transparent 1px);background-size:56px 56px}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em}
+h1 em,h2 em{font-style:normal;background:linear-gradient(90deg,#00e5ff,#a56cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em,#ventures h2 em,#path h2 em,#about h2 em,.sand em{color:transparent}
+.label,.hero .label,.sand .label,#ventures .label,#path .label,#about .label{color:var(--neon);letter-spacing:.24em}
+.announce{background:linear-gradient(90deg,#0a0a0a,#3b1470,#0a0a0a);color:var(--neon);border-bottom:1px solid var(--neon)}
+header{position:sticky;top:0;z-index:40;background:rgba(10,10,10,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+section,#ventures,#about,#path{scroll-margin-top:80px}
+.sand{background:linear-gradient(180deg,rgba(29,11,51,.75),rgba(10,10,10,.4));color:var(--sand)}
+.services{gap:16px}
+.service,#ventures .venture,#ventures .venture+.venture,#path .path li,.term{background:rgba(22,18,36,.62);backdrop-filter:blur(12px);border:1px solid rgba(165,108,255,.45);border-top:2px solid var(--neon);border-radius:16px;box-shadow:0 0 24px rgba(165,108,255,.18);color:var(--sand)}
+.service p,.service:nth-child(n) p{color:var(--muted)}
+.service:nth-child(n){border-top-color:var(--neon)}
+.service:nth-child(even){border-top-color:var(--violet)}
+.service i{color:var(--neon)}
+.tilt:hover,#path .path li:hover{box-shadow:0 0 36px rgba(0,229,255,.4)}
+.terms a,.tags a,#about .tags a{background:rgba(0,229,255,.07);border-color:rgba(0,229,255,.55);color:#dffbff}
+.terms a:hover,.tags a:hover,#about .tags a:hover{background:var(--neon);color:#0a0a0a}
+.btn{text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.btn-blue,.contact .btn{background:linear-gradient(90deg,#00b8d4,#7b3fbf);border-color:transparent;color:#fff;box-shadow:0 0 22px rgba(0,229,255,.35)}
+.term:target{background:#2a1250;color:#fff;border-color:var(--neon)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
+.reveal.shown{opacity:1;transform:none}
+@media (max-width:680px){header{position:static}}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
 </head>
 <body>
 <header><nav class="wrap doc"><a class="brand" href="index.html">ARUNKUMAR NATARAJ<span>.</span></a><a class="btn small" href="index.html">&larr; Back to site</a></nav></header>
@@ -166,5 +266,51 @@ canvas[data-model]{display:block;width:100%;max-width:240px;aspect-ratio:1;margi
   <article class="term" id="cloud-computing"><h3>Cloud Computing</h3><p>Renting computing power, storage and software over the internet instead of owning the hardware.</p><small><b>Why it matters:</b> It lets a business scale up or down as demand changes.</small></article>
 </main>
 <footer><div class="wrap doc">&copy; 2026 Arunkumar Nataraj</div></footer>
+<script>
+// Falling snow, 1 to 27 December (by the visitor's own clock)
+(() => {
+  const now = new Date();
+  if (!(now.getMonth() === 11 && now.getDate() <= 27)) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.createElement('canvas');
+  c.id = 'snow'; c.setAttribute('aria-hidden', 'true');
+  c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50';
+  document.body.appendChild(c);
+  const g = c.getContext('2d');
+  let W, H, flakes;
+  const flake = y => ({ x: Math.random()*W, y, r: 1.2 + Math.random()*2.8, v: 25 + Math.random()*45, p: Math.random()*6.3 });
+  function size(){
+    const d = Math.min(devicePixelRatio, 2);
+    W = innerWidth; H = innerHeight; c.width = W*d; c.height = H*d; g.setTransform(d,0,0,d,0,0);
+    flakes = Array.from({ length: Math.min(160, Math.round(W/8)) }, () => flake(Math.random()*H));
+  }
+  let last = 0;
+  function fall(ms){
+    const dt = Math.min((ms - last)/1000, .05); last = ms;
+    g.clearRect(0,0,W,H);
+    // white flakes with a blue edge, so they show on light and dark sections
+    g.fillStyle = '#fff'; g.strokeStyle = 'rgba(70,160,220,.7)'; g.lineWidth = 1;
+    for (const f of flakes){
+      f.y += f.v*dt; f.x += Math.sin(ms/900 + f.p)*.4;
+      if (f.y > H + 5) Object.assign(f, flake(-5));
+      g.beginPath(); g.arc(f.x, f.y, f.r, 0, 6.3); g.fill(); g.stroke();
+    }
+    requestAnimationFrame(fall);
+  }
+  addEventListener('resize', size);
+  size(); requestAnimationFrame(fall);
+})();
+</script>
+<script>
+// Panels rise into place as they are scrolled to
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target); e.target.classList.add('shown');
+    setTimeout(() => e.target.classList.remove('reveal','shown'), 800);
+  }), { threshold: .12 });
+  document.querySelectorAll('.venture,.service,.path li,.term').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+}
+</script>
 </body>
 </html>
