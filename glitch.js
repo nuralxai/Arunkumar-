@@ -1,15 +1,12 @@
-// Screen-wide glitch bursts whenever the snow (1 to 27 December) is not falling.
-// Add ?glitch to a page address to preview it during the snow dates.
+// Screen-wide glitch bursts, alongside the snow
 (() => {
-  const now = new Date();
-  const snowing = now.getMonth() === 11 && now.getDate() <= 27;
-  if (snowing && !new URLSearchParams(location.search).has('glitch')) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const BURST = 450; // milliseconds
   const GAP = 5000;  // clear reading time between bursts
   const style = document.createElement('style');
   style.textContent = `
+html,body{overflow-x:clip}
 .glitch{animation:glitch ${BURST}ms steps(3,end) 1}
 @keyframes glitch{
   0%{filter:drop-shadow(-6px 0 #00e5ff) drop-shadow(6px 0 #ff2e74);translate:var(--gx) 0}
